@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9b333f21d9b1f7852f63ef839207a684",
+    "content-hash": "1fec8fbb9d4efa7ad315f9e4ecb54f74",
     "packages": [
         {
             "name": "composer/installers",
@@ -707,16 +707,16 @@
         },
         {
             "name": "smededwards/aeon",
-            "version": "v0.4.1",
+            "version": "v0.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/smededwards/aeon.git",
-                "reference": "09a8a4a986cb8c99f451b1f58f664dd0f3e90549"
+                "reference": "33f126489eb2f3155cf2bc759e43f219204b4070"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/smededwards/aeon/zipball/09a8a4a986cb8c99f451b1f58f664dd0f3e90549",
-                "reference": "09a8a4a986cb8c99f451b1f58f664dd0f3e90549",
+                "url": "https://api.github.com/repos/smededwards/aeon/zipball/33f126489eb2f3155cf2bc759e43f219204b4070",
+                "reference": "33f126489eb2f3155cf2bc759e43f219204b4070",
                 "shasum": ""
             },
             "require": {
@@ -732,7 +732,8 @@
                     "class-plugin.php",
                     "class-settings.php",
                     "admin/",
-                    "features/"
+                    "features/",
+                    "flux/"
                 ]
             },
             "scripts": {
@@ -755,23 +756,23 @@
             "description": "Aeon portfolio plugin",
             "homepage": "https://github.com/smededwards/aeon",
             "support": {
-                "source": "https://github.com/smededwards/aeon/tree/v0.4.1",
+                "source": "https://github.com/smededwards/aeon/tree/v0.5.1",
                 "issues": "https://github.com/smededwards/aeon/issues"
             },
-            "time": "2026-11-23T10:08:04+00:00"
+            "time": "2026-11-26T01:04:11+00:00"
         },
         {
             "name": "smededwards/obel",
-            "version": "v0.4.1",
+            "version": "v0.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/smededwards/obel.git",
-                "reference": "42f9415ec1ed8bf1e6aa5a9814b0cb2c0c7729ed"
+                "reference": "54535114baa104905e69bb739b39f0461d809d7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/smededwards/obel/zipball/42f9415ec1ed8bf1e6aa5a9814b0cb2c0c7729ed",
-                "reference": "42f9415ec1ed8bf1e6aa5a9814b0cb2c0c7729ed",
+                "url": "https://api.github.com/repos/smededwards/obel/zipball/54535114baa104905e69bb739b39f0461d809d7e",
+                "reference": "54535114baa104905e69bb739b39f0461d809d7e",
                 "shasum": ""
             },
             "require": {
@@ -802,23 +803,23 @@
             "description": "Obel portfolio theme",
             "homepage": "https://github.com/smededwards/obel",
             "support": {
-                "source": "https://github.com/smededwards/obel/tree/v0.4.1",
+                "source": "https://github.com/smededwards/obel/tree/v0.5.1",
                 "issues": "https://github.com/smededwards/obel/issues"
             },
-            "time": "2026-11-23T10:08:12+00:00"
+            "time": "2026-11-26T01:04:15+00:00"
         },
         {
             "name": "smededwards/rune",
-            "version": "v0.3.1",
+            "version": "v0.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/smededwards/rune.git",
-                "reference": "fdd9f0fafb86dea6148a03754b5feadee9000969"
+                "reference": "4f5e5057ebcafc8b9894118e1135ebc28dab381e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/smededwards/rune/zipball/fdd9f0fafb86dea6148a03754b5feadee9000969",
-                "reference": "fdd9f0fafb86dea6148a03754b5feadee9000969",
+                "url": "https://api.github.com/repos/smededwards/rune/zipball/4f5e5057ebcafc8b9894118e1135ebc28dab381e",
+                "reference": "4f5e5057ebcafc8b9894118e1135ebc28dab381e",
                 "shasum": ""
             },
             "require": {
@@ -834,7 +835,7 @@
                     "class-plugin.php",
                     "blocks/",
                     "editor/",
-                    "frontend/"
+                    "front-end/"
                 ]
             },
             "scripts": {
@@ -857,10 +858,10 @@
             "description": "Rune portfolio plugin",
             "homepage": "https://github.com/smededwards/rune",
             "support": {
-                "source": "https://github.com/smededwards/rune/tree/v0.3.1",
+                "source": "https://github.com/smededwards/rune/tree/v0.4.1",
                 "issues": "https://github.com/smededwards/rune/issues"
             },
-            "time": "2026-11-23T10:08:16+00:00"
+            "time": "2026-11-26T01:04:19+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
